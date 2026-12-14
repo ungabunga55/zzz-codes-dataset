@@ -11,6 +11,9 @@ jobs:
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       HF_REPO: ${{ vars.HF_REPO }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_USERNAME: zenlesscodes
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,7 +34,16 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Mirror to Hugging Face (only when HF_TOKEN and HF_REPO are set)
-        if: steps.commit.outputs.changed == 'true' && env.HF_TOKEN != '' && env.HF_REPO != ''
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') && env.HF_TOKEN != '' && env.HF_REPO != ''
         run: |
           pip install -q huggingface_hub
           hf upload "$HF_REPO" . . --repo-type dataset --include "data/codes.*" --include "README.md" --include "LICENSE" --commit-message "Update snapshot $(date -u +%F)"
+      # The dataset id comes from data/dataset-metadata.json. Set ONE secret: KAGGLE_API_TOKEN (new tokens)
+      # or KAGGLE_KEY (legacy key from kaggle.json).
+      - name: New version on Kaggle (only when a Kaggle secret is set)
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') && (env.KAGGLE_API_TOKEN != '' || env.KAGGLE_KEY != '')
+        run: |
+          [ -n "$KAGGLE_API_TOKEN" ] || unset KAGGLE_API_TOKEN
+          [ -n "$KAGGLE_KEY" ] || unset KAGGLE_KEY
+          pip install -q kaggle
+          kaggle datasets version -p data -m "Update snapshot $(date -u +%F)"
