@@ -1,0 +1,37 @@
+name: update
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_REPO: ${{ vars.HF_REPO }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python scripts/build.py
+      - name: Commit when the data changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/codes.csv data/codes.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Update snapshot $(date -u +%F)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Mirror to Hugging Face (only when HF_TOKEN and HF_REPO are set)
+        if: steps.commit.outputs.changed == 'true' && env.HF_TOKEN != '' && env.HF_REPO != ''
+        run: |
+          pip install -q huggingface_hub
+          hf upload "$HF_REPO" . . --repo-type dataset --include "data/codes.*" --include "README.md" --include "LICENSE" --commit-message "Update snapshot $(date -u +%F)"

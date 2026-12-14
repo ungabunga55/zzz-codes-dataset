@@ -1,0 +1,13 @@
+{
+  "title": "Zenless Zone Zero Redemption Codes",
+  "upload_type": "dataset",
+  "description": "<p>Every Zenless Zone Zero (ZZZ) redemption code tracked by <a href=\"https://zenlesscodes.com\">zenlesscodes.com</a> since 2024: active and expired codes with rewards, Polychrome amounts, first-seen dates, expiry dates and server limits. Snapshot of the free API at https://zenlesscodes.com/api/codes.</p>",
+  "creators": [{ "name": "ZenlessCodes" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["Zenless Zone Zero", "ZZZ", "redemption codes", "HoYoverse", "gacha games", "video games"],
+  "related_identifiers": [
+    { "identifier": "https://zenlesscodes.com", "relation": "isDerivedFrom", "resource_type": "dataset" },
+    { "identifier": "https://zenlesscodes.com/api/codes", "relation": "isSupplementTo", "resource_type": "dataset" }
+  ]
+}

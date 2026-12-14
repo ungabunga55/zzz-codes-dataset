@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please credit zenlesscodes.com with a link."
+title: "Zenless Zone Zero Redemption Codes"
+type: dataset
+authors:
+  - name: "ZenlessCodes"
+    website: "https://zenlesscodes.com"
+url: "https://zenlesscodes.com"
+license: CC-BY-4.0
+keywords: ["Zenless Zone Zero", "redemption codes", "HoYoverse"]
