@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zenless Zone Zero Codes in Numbers: 143 Codes Charted</title>
+<meta name="description" content="143 Zenless Zone Zero redemption codes since launch, charted: how many appear each quarter, how many Polychromes they give and how long a code lives. Open data, CC BY 4.0.">
+<link rel="canonical" href="https://ungabunga55.github.io/zzz-codes-dataset/">
+<meta property="og:title" content="Zenless Zone Zero codes in numbers">
+<meta property="og:description" content="143 Zenless Zone Zero redemption codes since launch, charted: how many appear each quarter, how many Polychromes they give and how long a code lives. Open data, CC BY 4.0.">
+<meta property="og:url" content="https://ungabunga55.github.io/zzz-codes-dataset/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Zenless Zone Zero Redemption Codes", "description": "143 Zenless Zone Zero redemption codes since launch, charted: how many appear each quarter, how many Polychromes they give and how long a code lives. Open data, CC BY 4.0.", "url": "https://ungabunga55.github.io/zzz-codes-dataset/", "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": "2026-12-14", "isBasedOn": "https://zenlesscodes.com/api/codes", "creator": {"@type": "Organization", "name": "ZenlessCodes", "url": "https://zenlesscodes.com"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/ungabunga55/zzz-codes-dataset/raw/main/data/codes.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://github.com/ungabunga55/zzz-codes-dataset/raw/main/data/codes.json"}]}</script>
+<style>
+:root {
+  color-scheme: light dark;
+  --surface: #ffffff; --panel: #f6f6f4; --text: #191919; --muted: #666666; --line: #e3e3e0;
+  --series: #257de0; --link: #1a62b8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --surface: #191919; --panel: #222222; --text: #efefef; --muted: #9c9c9c; --line: #333333;
+          --series: #338ced; --link: #6fb0f5; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--text);
+       font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 1.25rem; margin: 48px 0 6px; }
+p { margin: 0 0 14px; }
+a { color: var(--link); }
+.lead { font-size: 1.1rem; }
+.muted, figcaption, footer { color: var(--muted); font-size: .9rem; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 28px 0 8px; }
+.tile { background: var(--panel); border-radius: 10px; padding: 16px 18px; }
+.tile b { display: block; font-size: 1.9rem; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--muted); font-size: .9rem; }
+figure { margin: 14px 0 0; position: relative; overflow-x: auto; }
+figure svg { min-width: 540px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+.bar { fill: var(--series); }
+.hit { fill: transparent; }
+.grid { stroke: var(--line); stroke-width: 1; }
+.base { stroke: var(--muted); stroke-width: 1; }
+.axis { fill: var(--muted); font-size: 11px; }
+.year { font-weight: 600; }
+.cat { fill: var(--text); font-size: 13px; }
+.value { fill: var(--text); font-size: 12px; font-variant-numeric: tabular-nums; }
+.share { fill: var(--muted); }
+.mark { outline: none; }
+.mark:hover .bar, .mark:focus-visible .bar { opacity: .78; }
+.mark:focus-visible .hit { stroke: var(--text); stroke-width: 1; stroke-dasharray: 3 3; }
+#tip { position: fixed; z-index: 5; pointer-events: none; background: var(--text); color: var(--surface);
+       font-size: .85rem; padding: 5px 9px; border-radius: 6px; white-space: nowrap; display: none; }
+details { margin-top: 10px; }
+summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: .9rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--muted); font-weight: 600; }
+.get { background: var(--panel); border-radius: 10px; padding: 18px 20px; margin-top: 14px; }
+.get ul { margin: 0; padding-left: 20px; }
+code { font: .9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Zenless Zone Zero codes in numbers</h1>
+<p class="lead">Every redemption code for Zenless Zone Zero since the game launched in June 2024:
+how often codes appear, what they give and how long they last. The data comes from
+<a href="https://zenlesscodes.com">zenlesscodes.com</a>, which checks seven sources every 15 minutes and test-redeems each new code.</p>
+<p class="muted">Snapshot of December 14, 2026, rebuilt every week. For the codes that work right now, see the
+<a href="https://zenlesscodes.com">live list on zenlesscodes.com</a>.</p>
+
+<div class="tiles">
+  <div class="tile"><b>143</b><span>codes since launch</span></div>
+  <div class="tile"><b>8</b><span>active on Dec 14</span></div>
+  <div class="tile"><b>11,510</b><span>Polychromes given away</span></div>
+  <div class="tile"><b>39 days</b><span>median code lifetime</span></div>
+</div>
+<p class="muted">11,510 Polychromes is about 71 pulls at 160 each.</p>
+
+<h2>New codes per quarter</h2>
+<p>The busiest quarter so far was Q1 2026 with 21 codes.
+By year: 25 in 2024, 55 in 2025, 60 in 2026.</p>
+<figure><svg viewBox="0 0 720 250" role="img" aria-label="New codes per quarter"><line class="grid" x1="44" x2="712" y1="206.0" y2="206.0"/><text class="axis" x="36" y="210.0" text-anchor="end">0</text><line class="grid" x1="44" x2="712" y1="160.0" y2="160.0"/><text class="axis" x="36" y="164.0" text-anchor="end">6</text><line class="grid" x1="44" x2="712" y1="114.0" y2="114.0"/><text class="axis" x="36" y="118.0" text-anchor="end">12</text><line class="grid" x1="44" x2="712" y1="68.0" y2="68.0"/><text class="axis" x="36" y="72.0" text-anchor="end">18</text><line class="grid" x1="44" x2="712" y1="22.0" y2="22.0"/><text class="axis" x="36" y="26.0" text-anchor="end">24</text><g class="mark" tabindex="0" data-tip="Q2 2024: 1 codes"><title>Q2 2024: 1 codes</title><rect class="hit" x="44.0" y="22" width="60.7" height="184"/><path class="bar" d="M62.4,206 V202.3 Q62.4,198.3 66.4,198.3 H82.4 Q86.4,198.3 86.4,202.3 V206 Z"/><text class="value" x="74.4" y="192.3" text-anchor="middle">1</text></g><text class="axis" x="74.4" y="222" text-anchor="middle">Q2</text><text class="axis year" x="74.4" y="238" text-anchor="middle">2024</text><g class="mark" tabindex="0" data-tip="Q3 2024: 15 codes"><title>Q3 2024: 15 codes</title><rect class="hit" x="104.7" y="22" width="60.7" height="184"/><path class="bar" d="M123.1,206 V95.0 Q123.1,91.0 127.1,91.0 H143.1 Q147.1,91.0 147.1,95.0 V206 Z"/><text class="value" x="135.1" y="85.0" text-anchor="middle">15</text></g><text class="axis" x="135.1" y="222" text-anchor="middle">Q3</text><g class="mark" tabindex="0" data-tip="Q4 2024: 9 codes"><title>Q4 2024: 9 codes</title><rect class="hit" x="165.5" y="22" width="60.7" height="184"/><path class="bar" d="M183.8,206 V141.0 Q183.8,137.0 187.8,137.0 H203.8 Q207.8,137.0 207.8,141.0 V206 Z"/><text class="value" x="195.8" y="131.0" text-anchor="middle">9</text></g><text class="axis" x="195.8" y="222" text-anchor="middle">Q4</text><g class="mark" tabindex="0" data-tip="Q1 2025: 8 codes"><title>Q1 2025: 8 codes</title><rect class="hit" x="226.2" y="22" width="60.7" height="184"/><path class="bar" d="M244.5,206 V148.7 Q244.5,144.7 248.5,144.7 H264.5 Q268.5,144.7 268.5,148.7 V206 Z"/><text class="value" x="256.5" y="138.7" text-anchor="middle">8</text></g><text class="axis" x="256.5" y="222" text-anchor="middle">Q1</text><text class="axis year" x="256.5" y="238" text-anchor="middle">2025</text><g class="mark" tabindex="0" data-tip="Q2 2025: 15 codes"><title>Q2 2025: 15 codes</title><rect class="hit" x="286.9" y="22" width="60.7" height="184"/><path class="bar" d="M305.3,206 V95.0 Q305.3,91.0 309.3,91.0 H325.3 Q329.3,91.0 329.3,95.0 V206 Z"/><text class="value" x="317.3" y="85.0" text-anchor="middle">15</text></g><text class="axis" x="317.3" y="222" text-anchor="middle">Q2</text><g class="mark" tabindex="0" data-tip="Q3 2025: 15 codes"><title>Q3 2025: 15 codes</title><rect class="hit" x="347.6" y="22" width="60.7" height="184"/><path class="bar" d="M366.0,206 V95.0 Q366.0,91.0 370.0,91.0 H386.0 Q390.0,91.0 390.0,95.0 V206 Z"/><text class="value" x="378.0" y="85.0" text-anchor="middle">15</text></g><text class="axis" x="378.0" y="222" text-anchor="middle">Q3</text><g class="mark" tabindex="0" data-tip="Q4 2025: 17 codes"><title>Q4 2025: 17 codes</title><rect class="hit" x="408.4" y="22" width="60.7" height="184"/><path class="bar" d="M426.7,206 V79.7 Q426.7,75.7 430.7,75.7 H446.7 Q450.7,75.7 450.7,79.7 V206 Z"/><text class="value" x="438.7" y="69.7" text-anchor="middle">17</text></g><text class="axis" x="438.7" y="222" text-anchor="middle">Q4</text><g class="mark" tabindex="0" data-tip="Q1 2026: 21 codes"><title>Q1 2026: 21 codes</title><rect class="hit" x="469.1" y="22" width="60.7" height="184"/><path class="bar" d="M487.5,206 V49.0 Q487.5,45.0 491.5,45.0 H507.5 Q511.5,45.0 511.5,49.0 V206 Z"/><text class="value" x="499.5" y="39.0" text-anchor="middle">21</text></g><text class="axis" x="499.5" y="222" text-anchor="middle">Q1</text><text class="axis year" x="499.5" y="238" text-anchor="middle">2026</text><g class="mark" tabindex="0" data-tip="Q2 2026: 11 codes"><title>Q2 2026: 11 codes</title><rect class="hit" x="529.8" y="22" width="60.7" height="184"/><path class="bar" d="M548.2,206 V125.7 Q548.2,121.7 552.2,121.7 H568.2 Q572.2,121.7 572.2,125.7 V206 Z"/><text class="value" x="560.2" y="115.7" text-anchor="middle">11</text></g><text class="axis" x="560.2" y="222" text-anchor="middle">Q2</text><g class="mark" tabindex="0" data-tip="Q3 2026: 13 codes"><title>Q3 2026: 13 codes</title><rect class="hit" x="590.5" y="22" width="60.7" height="184"/><path class="bar" d="M608.9,206 V110.3 Q608.9,106.3 612.9,106.3 H628.9 Q632.9,106.3 632.9,110.3 V206 Z"/><text class="value" x="620.9" y="100.3" text-anchor="middle">13</text></g><text class="axis" x="620.9" y="222" text-anchor="middle">Q3</text><g class="mark" tabindex="0" data-tip="Q4 2026: 15 codes"><title>Q4 2026: 15 codes</title><rect class="hit" x="651.3" y="22" width="60.7" height="184"/><path class="bar" d="M669.6,206 V95.0 Q669.6,91.0 673.6,91.0 H689.6 Q693.6,91.0 693.6,95.0 V206 Z"/><text class="value" x="681.6" y="85.0" text-anchor="middle">15</text></g><text class="axis" x="681.6" y="222" text-anchor="middle">Q4</text><line class="base" x1="44" x2="712" y1="206" y2="206"/></svg>
+<figcaption>Codes by the quarter they first appeared. 3 codes have no known date and are left out.</figcaption></figure>
+
+<h2>Polychromes per quarter</h2>
+<p>Q3 2025 gave the most: 1,350 Polychromes. The 22 codes worth 300 or more
+account for 57% of every Polychrome ever given by a code.</p>
+<figure><svg viewBox="0 0 720 250" role="img" aria-label="Polychromes from codes per quarter"><line class="grid" x1="44" x2="712" y1="206.0" y2="206.0"/><text class="axis" x="36" y="210.0" text-anchor="end">0</text><line class="grid" x1="44" x2="712" y1="160.0" y2="160.0"/><text class="axis" x="36" y="164.0" text-anchor="end">400</text><line class="grid" x1="44" x2="712" y1="114.0" y2="114.0"/><text class="axis" x="36" y="118.0" text-anchor="end">800</text><line class="grid" x1="44" x2="712" y1="68.0" y2="68.0"/><text class="axis" x="36" y="72.0" text-anchor="end">1,200</text><line class="grid" x1="44" x2="712" y1="22.0" y2="22.0"/><text class="axis" x="36" y="26.0" text-anchor="end">1,600</text><g class="mark" tabindex="0" data-tip="Q2 2024: 300 Polychromes"><title>Q2 2024: 300 Polychromes</title><rect class="hit" x="44.0" y="22" width="60.7" height="184"/><path class="bar" d="M62.4,206 V175.5 Q62.4,171.5 66.4,171.5 H82.4 Q86.4,171.5 86.4,175.5 V206 Z"/><text class="value" x="74.4" y="165.5" text-anchor="middle">300</text></g><text class="axis" x="74.4" y="222" text-anchor="middle">Q2</text><text class="axis year" x="74.4" y="238" text-anchor="middle">2024</text><g class="mark" tabindex="0" data-tip="Q3 2024: 1,000 Polychromes"><title>Q3 2024: 1,000 Polychromes</title><rect class="hit" x="104.7" y="22" width="60.7" height="184"/><path class="bar" d="M123.1,206 V95.0 Q123.1,91.0 127.1,91.0 H143.1 Q147.1,91.0 147.1,95.0 V206 Z"/><text class="value" x="135.1" y="85.0" text-anchor="middle">1,000</text></g><text class="axis" x="135.1" y="222" text-anchor="middle">Q3</text><g class="mark" tabindex="0" data-tip="Q4 2024: 800 Polychromes"><title>Q4 2024: 800 Polychromes</title><rect class="hit" x="165.5" y="22" width="60.7" height="184"/><path class="bar" d="M183.8,206 V118.0 Q183.8,114.0 187.8,114.0 H203.8 Q207.8,114.0 207.8,118.0 V206 Z"/><text class="value" x="195.8" y="108.0" text-anchor="middle">800</text></g><text class="axis" x="195.8" y="222" text-anchor="middle">Q4</text><g class="mark" tabindex="0" data-tip="Q1 2025: 960 Polychromes"><title>Q1 2025: 960 Polychromes</title><rect class="hit" x="226.2" y="22" width="60.7" height="184"/><path class="bar" d="M244.5,206 V99.6 Q244.5,95.6 248.5,95.6 H264.5 Q268.5,95.6 268.5,99.6 V206 Z"/><text class="value" x="256.5" y="89.6" text-anchor="middle">960</text></g><text class="axis" x="256.5" y="222" text-anchor="middle">Q1</text><text class="axis year" x="256.5" y="238" text-anchor="middle">2025</text><g class="mark" tabindex="0" data-tip="Q2 2025: 1,190 Polychromes"><title>Q2 2025: 1,190 Polychromes</title><rect class="hit" x="286.9" y="22" width="60.7" height="184"/><path class="bar" d="M305.3,206 V73.2 Q305.3,69.2 309.3,69.2 H325.3 Q329.3,69.2 329.3,73.2 V206 Z"/><text class="value" x="317.3" y="63.2" text-anchor="middle">1,190</text></g><text class="axis" x="317.3" y="222" text-anchor="middle">Q2</text><g class="mark" tabindex="0" data-tip="Q3 2025: 1,350 Polychromes"><title>Q3 2025: 1,350 Polychromes</title><rect class="hit" x="347.6" y="22" width="60.7" height="184"/><path class="bar" d="M366.0,206 V54.8 Q366.0,50.8 370.0,50.8 H386.0 Q390.0,50.8 390.0,54.8 V206 Z"/><text class="value" x="378.0" y="44.8" text-anchor="middle">1,350</text></g><text class="axis" x="378.0" y="222" text-anchor="middle">Q3</text><g class="mark" tabindex="0" data-tip="Q4 2025: 1,270 Polychromes"><title>Q4 2025: 1,270 Polychromes</title><rect class="hit" x="408.4" y="22" width="60.7" height="184"/><path class="bar" d="M426.7,206 V63.9 Q426.7,59.9 430.7,59.9 H446.7 Q450.7,59.9 450.7,63.9 V206 Z"/><text class="value" x="438.7" y="53.9" text-anchor="middle">1,270</text></g><text class="axis" x="438.7" y="222" text-anchor="middle">Q4</text><g class="mark" tabindex="0" data-tip="Q1 2026: 1,350 Polychromes"><title>Q1 2026: 1,350 Polychromes</title><rect class="hit" x="469.1" y="22" width="60.7" height="184"/><path class="bar" d="M487.5,206 V54.8 Q487.5,50.8 491.5,50.8 H507.5 Q511.5,50.8 511.5,54.8 V206 Z"/><text class="value" x="499.5" y="44.8" text-anchor="middle">1,350</text></g><text class="axis" x="499.5" y="222" text-anchor="middle">Q1</text><text class="axis year" x="499.5" y="238" text-anchor="middle">2026</text><g class="mark" tabindex="0" data-tip="Q2 2026: 980 Polychromes"><title>Q2 2026: 980 Polychromes</title><rect class="hit" x="529.8" y="22" width="60.7" height="184"/><path class="bar" d="M548.2,206 V97.3 Q548.2,93.3 552.2,93.3 H568.2 Q572.2,93.3 572.2,97.3 V206 Z"/><text class="value" x="560.2" y="87.3" text-anchor="middle">980</text></g><text class="axis" x="560.2" y="222" text-anchor="middle">Q2</text><g class="mark" tabindex="0" data-tip="Q3 2026: 1,040 Polychromes"><title>Q3 2026: 1,040 Polychromes</title><rect class="hit" x="590.5" y="22" width="60.7" height="184"/><path class="bar" d="M608.9,206 V90.4 Q608.9,86.4 612.9,86.4 H628.9 Q632.9,86.4 632.9,90.4 V206 Z"/><text class="value" x="620.9" y="80.4" text-anchor="middle">1,040</text></g><text class="axis" x="620.9" y="222" text-anchor="middle">Q3</text><g class="mark" tabindex="0" data-tip="Q4 2026: 1,120 Polychromes"><title>Q4 2026: 1,120 Polychromes</title><rect class="hit" x="651.3" y="22" width="60.7" height="184"/><path class="bar" d="M669.6,206 V81.2 Q669.6,77.2 673.6,77.2 H689.6 Q693.6,77.2 693.6,81.2 V206 Z"/><text class="value" x="681.6" y="71.2" text-anchor="middle">1,120</text></g><text class="axis" x="681.6" y="222" text-anchor="middle">Q4</text><line class="base" x1="44" x2="712" y1="206" y2="206"/></svg>
+<figcaption>Sum of the Polychromes in codes that first appeared in each quarter.</figcaption></figure>
+
+<h2>How long a code lives</h2>
+<p>Half of all codes are gone within 39 days. 23 of 94 (24%) lasted three days
+or less, and 21 of those were worth 300 Polychromes or more: the short-lived codes are the valuable
+ones, typically from version livestreams.</p>
+<figure><svg viewBox="0 0 720 188" role="img" aria-label="Code lifetime in days"><g class="mark" tabindex="0" data-tip="1–3 days: 23 codes (24%)"><title>1–3 days: 23 codes (24%)</title><rect class="hit" x="0" y="4" width="720" height="36"/><text class="cat" x="94" y="26.0" text-anchor="end">1–3 days</text><path class="bar" d="M104,12.0 H370.7 Q374.7,12.0 374.7,16.0 V28.0 Q374.7,32.0 370.7,32.0 H104 Z"/><text class="value" x="382.7" y="26.0">23 <tspan class="share">(24%)</tspan></text></g><g class="mark" tabindex="0" data-tip="4–14 days: 6 codes (6%)"><title>4–14 days: 6 codes (6%)</title><rect class="hit" x="0" y="40" width="720" height="36"/><text class="cat" x="94" y="62.0" text-anchor="end">4–14 days</text><path class="bar" d="M104,48.0 H170.6 Q174.6,48.0 174.6,52.0 V64.0 Q174.6,68.0 170.6,68.0 H104 Z"/><text class="value" x="182.6" y="62.0">6 <tspan class="share">(6%)</tspan></text></g><g class="mark" tabindex="0" data-tip="15–45 days: 43 codes (46%)"><title>15–45 days: 43 codes (46%)</title><rect class="hit" x="0" y="76" width="720" height="36"/><text class="cat" x="94" y="98.0" text-anchor="end">15–45 days</text><path class="bar" d="M104,84.0 H606.0 Q610.0,84.0 610.0,88.0 V100.0 Q610.0,104.0 606.0,104.0 H104 Z"/><text class="value" x="618.0" y="98.0">43 <tspan class="share">(46%)</tspan></text></g><g class="mark" tabindex="0" data-tip="46–90 days: 19 codes (20%)"><title>46–90 days: 19 codes (20%)</title><rect class="hit" x="0" y="112" width="720" height="36"/><text class="cat" x="94" y="134.0" text-anchor="end">46–90 days</text><path class="bar" d="M104,120.0 H323.6 Q327.6,120.0 327.6,124.0 V136.0 Q327.6,140.0 323.6,140.0 H104 Z"/><text class="value" x="335.6" y="134.0">19 <tspan class="share">(20%)</tspan></text></g><g class="mark" tabindex="0" data-tip="Over 90 days: 3 codes (3%)"><title>Over 90 days: 3 codes (3%)</title><rect class="hit" x="0" y="148" width="720" height="36"/><text class="cat" x="94" y="170.0" text-anchor="end">Over 90 days</text><path class="bar" d="M104,156.0 H135.3 Q139.3,156.0 139.3,160.0 V172.0 Q139.3,176.0 135.3,176.0 H104 Z"/><text class="value" x="147.3" y="170.0">3 <tspan class="share">(3%)</tspan></text></g><line class="base" x1="104" x2="104" y1="2" y2="186"/></svg>
+<figcaption>Days between first sighting and expiry, for the 94 codes where both dates are known.</figcaption></figure>
+
+<details><summary>Show the numbers as a table</summary><div class="scroll">
+<table><thead><tr><th>Quarter</th><th>New codes</th><th>Polychromes</th></tr></thead><tbody><tr><td>Q2 2024</td><td>1</td><td>300</td></tr><tr><td>Q3 2024</td><td>15</td><td>1,000</td></tr><tr><td>Q4 2024</td><td>9</td><td>800</td></tr><tr><td>Q1 2025</td><td>8</td><td>960</td></tr><tr><td>Q2 2025</td><td>15</td><td>1,190</td></tr><tr><td>Q3 2025</td><td>15</td><td>1,350</td></tr><tr><td>Q4 2025</td><td>17</td><td>1,270</td></tr><tr><td>Q1 2026</td><td>21</td><td>1,350</td></tr><tr><td>Q2 2026</td><td>11</td><td>980</td></tr><tr><td>Q3 2026</td><td>13</td><td>1,040</td></tr><tr><td>Q4 2026</td><td>15</td><td>1,120</td></tr></tbody></table>
+<table><thead><tr><th>Lifetime</th><th>Codes</th><th>Share</th></tr></thead><tbody><tr><td>1–3 days</td><td>23</td><td>24%</td></tr><tr><td>4–14 days</td><td>6</td><td>6%</td></tr><tr><td>15–45 days</td><td>43</td><td>46%</td></tr><tr><td>46–90 days</td><td>19</td><td>20%</td></tr><tr><td>Over 90 days</td><td>3</td><td>3%</td></tr></tbody></table>
+</div></details>
+
+<h2>Get the data</h2>
+<div class="get"><ul>
+<li>Files: <a href="https://github.com/ungabunga55/zzz-codes-dataset/blob/main/data/codes.csv">codes.csv</a> and
+<a href="https://github.com/ungabunga55/zzz-codes-dataset/blob/main/data/codes.json">codes.json</a> in the <a href="https://github.com/ungabunga55/zzz-codes-dataset">GitHub repository</a>.</li>
+<li>Live API: <code>https://zenlesscodes.com/api/codes</code> (JSON, no key, open CORS). <a href="https://zenlesscodes.com/about/#api">API documentation</a>.</li>
+<li>Clients: <code>npm install zzz-codes</code> or <code>pip install zzz-codes</code>
+(<a href="https://github.com/ungabunga55/zzz-codes">source</a>).</li>
+<li>Full code history with rewards and dates: <a href="https://zenlesscodes.com/history/">zenlesscodes.com/history</a>.</li>
+</ul></div>
+<p class="muted" style="margin-top:14px">License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+Use it freely and credit <a href="https://zenlesscodes.com">zenlesscodes.com</a> with a link.</p>
+
+<footer>Unofficial fan project, not affiliated with HoYoverse. Zenless Zone Zero is a trademark of its owner.
+Data by <a href="https://zenlesscodes.com">ZenlessCodes</a>.</footer>
+</main>
+<div id="tip" role="status"></div>
+<script>
+(function () {
+  var tip = document.getElementById('tip');
+  function show(el, x, y) {
+    tip.textContent = el.getAttribute('data-tip'); tip.style.display = 'block';
+    var w = tip.offsetWidth;
+    tip.style.left = Math.max(6, Math.min(x - w / 2, innerWidth - w - 6)) + 'px';
+    tip.style.top = Math.max(6, y - 38) + 'px';
+  }
+  function hide() { tip.style.display = 'none'; }
+  document.querySelectorAll('.mark').forEach(function (m) {
+    var t = m.querySelector('title'); if (t) t.remove();
+    m.setAttribute('aria-label', m.getAttribute('data-tip'));
+    m.addEventListener('mousemove', function (e) { show(m, e.clientX, e.clientY); });
+    m.addEventListener('mouseleave', hide);
+    m.addEventListener('focus', function () {
+      var r = m.querySelector('.bar').getBoundingClientRect(); show(m, r.left + r.width / 2, r.top);
+    });
+    m.addEventListener('blur', hide);
+  });
+})();
+</script>
+</body>
+</html>

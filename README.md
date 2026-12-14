@@ -21,6 +21,8 @@ configs:
 
 # Zenless Zone Zero Redemption Codes
 
+**Charts:** [Zenless Zone Zero codes in numbers](https://ungabunga55.github.io/zzz-codes-dataset/)
+
 Every Zenless Zone Zero (ZZZ) redemption code tracked by [zenlesscodes.com](https://zenlesscodes.com) since 2024: the codes that work today and the archive of expired ones, with rewards, Polychrome amounts, first-seen dates, expiry dates and server limits.
 
 The snapshot is refreshed weekly from the site's free API. For live data use the API itself: `https://zenlesscodes.com/api/codes` (JSON, no key, rebuilt every 15 minutes), documented at [zenlesscodes.com/about/#api](https://zenlesscodes.com/about/#api).
